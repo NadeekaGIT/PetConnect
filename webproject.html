@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Rescue Rehome Management System</title>
+        
+    <link rel="stylesheet" href="cssfile.css">  
+      
+</head>
+<body>
+<script src="javascript.js"></script>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">Meet Your Friend</div>
+            <div class="nav-links">
+               <a href="#welcome-page" onclick="showPage('welcome-page')">Home</a>
+               <!-- <a href="#dashboard-page" onclick="showPage('dashboard-page')">Browse Pets</a>
+                <a href="#donate-page" onclick="showPage('donate-page')">Donate Pet</a>-->
+            </div>
+            <div class="auth-buttons">
+                <a href="userlogin.php" class="btn login">Login</a>
+    <a href="userregister.html" class="btn register">Register</a>
+    <a href="adminloginform.php" class="btn register">Admin Login</a>
+    <a href="#" class="btn logout" style="display: none;">Logout</a>
+            </div>
+        </nav>
+
+        <div id="welcome-page">
+            <header class="hero">
+                <h1>Welcome to Pet Rescue Rehoming</h1>
+                <p>We connect pets in need with loving homes and support animal welfare. Find your new best friend today!</p>
+                
+            </header>
+
+            <section class="how-it-works">
+                <h2 class="section-title">How Our Adoption Process Works</h2>
+                <div class="work-step">
+                    <h3>Browse & Discover</h3>
+                    <p>Explore a variety of adoptable pets. Use filters by type, age, and location to find your perfect match.</p>
+                </div>
+                <div class="work-step">
+                    <h3>Connect & Meet</h3>
+                    <p>Apply to adopt, schedule a meeting with your chosen pet, and get to know them in person.</p>
+                </div>
+                <div class="work-step">
+                    <h3>Adopt & Cherish</h3>
+                    <p>Complete the adoption process and welcome your new family member into a loving home.</p>
+                </div>
+            </section>
+
+            <section class="mission-section">
+                <h2 class="section-title">Join Our Mission</h2>
+                <div class="mission-item">
+                    <img src="admin/img/hamster1.jpg" alt="Donate a Pet Icon">
+                    <h3>Donate a Pet</h3>
+                    <p>Do you have a pet you can no longer care for? We provide a safe and caring process. Help us connect them with a new family.</p>
+                </div>
+                <div class="mission-item">
+                    <img src="admin/img/cat2.jpg" alt="Support Us Icon">
+                    <h3>Support Us</h3>
+                    <p>Every contribution helps us provide food, medical care, and shelter for pets we care for. Learn how you can make a difference and join our community.</p>
+                </div>
+            </section>
+        </div>
+
+        <div id="dashboard-page">
+            <header class="dashboard-header">
+                <h1>Welcome to Your Pet Adoption Hub</h1>
+                <p>You can find your new best friend or keep track of your favorites. We aim to make finding a new companion easy and joyful for everyone involved.</p>
+            </header>
+
+            <section class="pet-browse-section">
+                <h2>Browse Our Lovable Pets</h2>
+                <div class="filter-buttons">
+                    <button class="btn active">Dogs</button>
+                    <button class="btn">Cats</button>
+                    <button class="btn">Birds</button>          
+                    <button class="btn">Small Animals</button>
+                    <button class="btn">Reptiles</button>
+                    <button class="btn">Other</button>
+                </div>
+            </section>
+
+            <section class="meet-buddy-section">
+                <img src="https://www.bing.com/th/id/OIP.DnyF2bLhv9mm68O11--BYAHaFj?w=251&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" alt="Buddy the Golden Retriever">
+                <div class="buddy-info">
+                    <h2>Meet Buddy!</h2>
+                    <p>Buddy is a cute Golden Retriever mix, 2 years old, male. He is playful, friendly, and affectionate. He loves walks, playing fetch, and cuddling on the couch. He gets along well with other dogs and would make a great addition to any loving family.</p>
+                    <div class="info-tags">
+                        <span class="info-tag">Golden Retriever</span>
+                        <span class="info-tag">Dog</span>
+                        <span class="info-tag">2 years old</span>
+                        <span class="info-tag">Male</span>
+                    </div>
+                    <h4>Personal History</h4>
+                    <ul>
+                        <li><small>Good with cats</small></li>
+                        <li><small>Good with children of all ages</small></li>
+                        <li><small>House trained and leash trained</small></li>
+                        <li><small>Crate trained</small></li>
+                    </ul>
+                </div>
+            </section>-->
+            
+            <section class="form-section">
+                <h3>Adopt Buddy</h3>
+                <p style="text-align:center; color:#666;">Fill out this form to show your interest in adopting Buddy.</p>-->
+                <form class="form-grid">
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="full-name" placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address">
+                    </div>
+                    <div class="form-group form-full-width">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group form-full-width">
+                        <label for="address">Mailing Address</label>
+                        <input type="text" id="address" name="address" placeholder="Enter your full mailing address">
+                    </div> 
+                    <div class="form-group form-full-width">
+                        <label for="comments">Comments & "Why Adopt" Essay</label>
+                        <textarea id="comments" name="comments" rows="5" placeholder="Tell us why you would be a good fit for Buddy and any other comments here."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Submit Adoption Request</button>
+                </form>
+            </section>
+        </div>
+        
+        <!--<div id="donate-page">
+            <section class="give-pet-section"> 
+                <h2>Give a Pet a New Beginning</h2>
+                <p>If you need to re-home your pet, we can help. Fill out the form below and our team will guide you through the caring and safe process.</p>
+                <div class="give-pet-form">
+                    <form class="form-grid">
+                        <div class="form-group">
+                            <label for="pet-name">Pet's Name</label>
+                            <input type="text" id="pet-name" name="pet-name" placeholder="Pet's Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="pet-type">Pet Type</label>
+                            <select id="pet-type" name="pet-type">
+                                <option value="dog">Dog</option>
+                                <option value="cat">Cat</option>
+                                <option value="bird">Bird</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" name="location" placeholder="City, State, Zip Code">
+                        </div>
+                        <div class="form-group">
+                            <label for="pet-age">Pet's Age</label>
+                            <input type="text" id="pet-age" name="pet-age" placeholder="e.g., 2 years, 6 months">
+                        </div>
+                        <div class="form-group form-full-width">
+                            <label for="reasons">Why are you rehoming?</label>
+                            <textarea id="reasons" name="reasons" rows="3" placeholder="Explain the circumstances that require you to rehome your pet."></textarea>
+                        </div>
+                        <div class="form-group form-full-width">
+                            <label for="your-name">Your Name</label>
+                            <input type="text" id="your-name" name="your-name" placeholder="Your Full Name">
+                        </div>
+                        <div class="form-group form-full-width">
+                            <label for="your-email">Your Email</label>
+                            <input type="email" id="your-email" name="your-email" placeholder="Your Email Address">
+                        </div>
+                        <button type="submit" class="btn-submit">Submit Rehoming Request</button>
+                    </form>
+                </div>
+            </section>
+        </div> -->
+        
+        <footer class="footer">
+            <div class="footer-column">
+                <div class="footer-logo">Meet Your Friend</div>
+                <p style="font-size:14px; color:#666; max-width: 250px;">We connect pets in need with loving homes and support animal welfare.</p>
+                <div class="footer-social-icons">
+                    </div>
+            </div>
+            <div class="footer-column">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <a href="#">Adoption Guide</a>
+                <a href="#">Fostering Stories</a>
+                <a href="#">Success Stories</a>
+            </div>
+            <div class="footer-column">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </footer>
+    </div>
+
+    
+    </body>
+</html>
